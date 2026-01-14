@@ -1,0 +1,109 @@
+
+
+Step 9999/100000 | Episode reward: -5682.40 | Mean reward (10 eps): -6136.11 | Episode length: 1000
+New best model saved! Mean reward: -6136.11
+Step 10999/100000 | Episode reward: -6686.49 | Mean reward (10 eps): -6052.71 | Episode length: 1000
+New best model saved! Mean reward: -6052.71
+Step 11999/100000 | Episode reward: -4526.08 | Mean reward (10 eps): -5781.88 | Episode length: 1000
+New best model saved! Mean reward: -5781.88
+Step 12999/100000 | Episode reward: -4636.99 | Mean reward (10 eps): -5581.11 | Episode length: 1000
+New best model saved! Mean reward: -5581.11
+Step 13999/100000 | Episode reward: -2672.64 | Mean reward (10 eps): -5179.27 | Episode length: 1000
+New best model saved! Mean reward: -5179.27
+Step 14999/100000 | Episode reward: -4610.87 | Mean reward (10 eps): -5168.85 | Episode length: 1000
+New best model saved! Mean reward: -5168.85
+Step 15999/100000 | Episode reward: -4714.09 | Mean reward (10 eps): -5076.41 | Episode length: 1000
+New best model saved! Mean reward: -5076.41
+Step 16999/100000 | Episode reward: -3888.74 | Mean reward (10 eps): -4656.97 | Episode length: 1000
+New best model saved! Mean reward: -4656.97
+Step 17999/100000 | Episode reward: -3817.01 | Mean reward (10 eps): -4457.63 | Episode length: 1000
+New best model saved! Mean reward: -4457.63
+Step 18999/100000 | Episode reward: -5081.48 | Mean reward (10 eps): -4631.68 | Episode length: 1000
+Step 19999/100000 | Episode reward: -4011.40 | Mean reward (10 eps): -4464.58 | Episode length: 1000
+Step 20999/100000 | Episode reward: -5022.52 | Mean reward (10 eps): -4298.18 | Episode length: 1000
+New best model saved! Mean reward: -4298.18
+Step 21999/100000 | Episode reward: -5377.37 | Mean reward (10 eps): -4383.31 | Episode length: 1000
+Step 22999/100000 | Episode reward: -6750.72 | Mean reward (10 eps): -4594.68 | Episode length: 1000
+Step 23999/100000 | Episode reward: -3408.28 | Mean reward (10 eps): -4668.25 | Episode length: 1000
+Step 24999/100000 | Episode reward: -5457.44 | Mean reward (10 eps): -4752.90 | Episode length: 1000
+Step 25999/100000 | Episode reward: -5888.84 | Mean reward (10 eps): -4870.38 | Episode length: 1000
+Step 26999/100000 | Episode reward: -4700.80 | Mean reward (10 eps): -4951.58 | Episode length: 1000
+Step 27999/100000 | Episode reward: -5440.80 | Mean reward (10 eps): -5113.96 | Episode length: 1000
+Step 28999/100000 | Episode reward: -3407.56 | Mean reward (10 eps): -4946.57 | Episode length: 1000
+Step 29999/100000 | Episode reward: -4686.29 | Mean reward (10 eps): -5014.06 | Episode length: 1000
+Step 30999/100000 | Episode reward: -3901.22 | Mean reward (10 eps): -4901.93 | Episode length: 1000
+Step 31999/100000 | Episode reward: -3984.80 | Mean reward (10 eps): -4762.67 | Episode length: 1000
+Step 32999/100000 | Episode reward: -3669.98 | Mean reward (10 eps): -4454.60 | Episode length: 1000
+Step 33999/100000 | Episode reward: -3074.92 | Mean reward (10 eps): -4421.26 | Episode length: 1000
+Step 34999/100000 | Episode reward: -3619.70 | Mean reward (10 eps): -4237.49 | Episode length: 1000
+New best model saved! Mean reward: -4237.49
+Step 35999/100000 | Episode reward: -5683.16 | Mean reward (10 eps): -4216.92 | Episode length: 1000
+New best model saved! Mean reward: -4216.92
+Step 36999/100000 | Episode reward: -7168.74 | Mean reward (10 eps): -4463.72 | Episode length: 1000
+Step 37999/100000 | Episode reward: -4299.03 | Mean reward (10 eps): -4349.54 | Episode length: 1000
+Step 38999/100000 | Episode reward: -2994.06 | Mean reward (10 eps): -4308.19 | Episode length: 1000
+Step 39999/100000 | Episode reward: -4003.75 | Mean reward (10 eps): -4239.93 | Episode length: 1000
+Step 40999/100000 | Episode reward: -4262.56 | Mean reward (10 eps): -4276.07 | Episode length: 1000
+Step 41999/100000 | Episode reward: -3288.66 | Mean reward (10 eps): -4206.45 | Episode length: 1000
+New best model saved! Mean reward: -4206.45
+Step 42999/100000 | Episode reward: -3546.15 | Mean reward (10 eps): -4194.07 | Episode length: 1000
+New best model saved! Mean reward: -4194.07
+Step 43999/100000 | Episode reward: -3364.21 | Mean reward (10 eps): -4223.00 | Episode length: 1000
+Step 44999/100000 | Episode reward: -5136.47 | Mean reward (10 eps): -4374.68 | Episode length: 1000
+Step 45999/100000 | Episode reward: -4362.51 | Mean reward (10 eps): -4242.61 | Episode length: 1000
+Step 46999/100000 | Episode reward: -4143.89 | Mean reward (10 eps): -3940.13 | Episode length: 1000
+New best model saved! Mean reward: -3940.13
+Step 47999/100000 | Episode reward: -6667.50 | Mean reward (10 eps): -4176.98 | Episode length: 1000
+Step 48999/100000 | Episode reward: -3978.44 | Mean reward (10 eps): -4275.42 | Episode length: 1000
+Step 49999/100000 | Episode reward: -4894.82 | Mean reward (10 eps): -4364.52 | Episode length: 1000
+Checkpoint saved at step 50000
+Step 50999/100000 | Episode reward: -4454.53 | Mean reward (10 eps): -4383.72 | Episode length: 1000
+Step 51999/100000 | Episode reward: -2398.48 | Mean reward (10 eps): -4294.70 | Episode length: 1000
+Step 52999/100000 | Episode reward: -4945.00 | Mean reward (10 eps): -4434.59 | Episode length: 1000
+Step 53999/100000 | Episode reward: -5256.73 | Mean reward (10 eps): -4623.84 | Episode length: 1000
+Step 54999/100000 | Episode reward: -5117.01 | Mean reward (10 eps): -4621.89 | Episode length: 1000
+Step 55999/100000 | Episode reward: -7443.00 | Mean reward (10 eps): -4929.94 | Episode length: 1000
+Step 56999/100000 | Episode reward: -5020.90 | Mean reward (10 eps): -5017.64 | Episode length: 1000
+Step 57999/100000 | Episode reward: -2411.36 | Mean reward (10 eps): -4592.03 | Episode length: 1000
+Step 58999/100000 | Episode reward: -5994.19 | Mean reward (10 eps): -4793.60 | Episode length: 1000
+Step 59999/100000 | Episode reward: -4475.55 | Mean reward (10 eps): -4751.68 | Episode length: 1000
+Step 60999/100000 | Episode reward: -3906.34 | Mean reward (10 eps): -4696.86 | Episode length: 1000
+Step 61999/100000 | Episode reward: -6091.76 | Mean reward (10 eps): -5066.19 | Episode length: 1000
+Step 62999/100000 | Episode reward: -5688.43 | Mean reward (10 eps): -5140.53 | Episode length: 1000
+Step 63999/100000 | Episode reward: -4214.72 | Mean reward (10 eps): -5036.33 | Episode length: 1000
+Step 64999/100000 | Episode reward: -3312.13 | Mean reward (10 eps): -4855.84 | Episode length: 1000
+Step 65999/100000 | Episode reward: -3241.38 | Mean reward (10 eps): -4435.68 | Episode length: 1000
+Step 66999/100000 | Episode reward: -4389.50 | Mean reward (10 eps): -4372.54 | Episode length: 1000
+Step 67999/100000 | Episode reward: -5890.75 | Mean reward (10 eps): -4720.48 | Episode length: 1000
+Step 68999/100000 | Episode reward: -3993.62 | Mean reward (10 eps): -4520.42 | Episode length: 1000
+Step 69999/100000 | Episode reward: -6034.89 | Mean reward (10 eps): -4676.35 | Episode length: 1000
+Step 70999/100000 | Episode reward: -5526.79 | Mean reward (10 eps): -4838.40 | Episode length: 1000
+Step 71999/100000 | Episode reward: -5076.19 | Mean reward (10 eps): -4736.84 | Episode length: 1000
+Step 72999/100000 | Episode reward: -5410.54 | Mean reward (10 eps): -4709.05 | Episode length: 1000
+Step 73999/100000 | Episode reward: -2821.16 | Mean reward (10 eps): -4569.69 | Episode length: 1000
+Step 74999/100000 | Episode reward: -5338.72 | Mean reward (10 eps): -4772.35 | Episode length: 1000
+Step 75999/100000 | Episode reward: -4991.98 | Mean reward (10 eps): -4947.41 | Episode length: 1000
+Step 76999/100000 | Episode reward: -3553.52 | Mean reward (10 eps): -4863.81 | Episode length: 1000
+Step 77999/100000 | Episode reward: -4218.65 | Mean reward (10 eps): -4696.60 | Episode length: 1000
+Step 78999/100000 | Episode reward: -4231.34 | Mean reward (10 eps): -4720.38 | Episode length: 1000
+Step 79999/100000 | Episode reward: -4287.77 | Mean reward (10 eps): -4545.67 | Episode length: 1000
+Step 80999/100000 | Episode reward: -3935.76 | Mean reward (10 eps): -4386.56 | Episode length: 1000
+Step 81999/100000 | Episode reward: -3098.89 | Mean reward (10 eps): -4188.83 | Episode length: 1000
+Step 82999/100000 | Episode reward: -5025.06 | Mean reward (10 eps): -4150.28 | Episode length: 1000
+Step 83999/100000 | Episode reward: -5060.49 | Mean reward (10 eps): -4374.22 | Episode length: 1000
+Step 84999/100000 | Episode reward: -2914.64 | Mean reward (10 eps): -4131.81 | Episode length: 1000
+Step 85999/100000 | Episode reward: -4548.54 | Mean reward (10 eps): -4087.47 | Episode length: 1000
+Step 86999/100000 | Episode reward: -5198.27 | Mean reward (10 eps): -4251.94 | Episode length: 1000
+Step 87999/100000 | Episode reward: -4334.93 | Mean reward (10 eps): -4263.57 | Episode length: 1000
+Step 88999/100000 | Episode reward: -4912.38 | Mean reward (10 eps): -4331.67 | Episode length: 1000
+Step 89999/100000 | Episode reward: -7812.57 | Mean reward (10 eps): -4684.15 | Episode length: 1000
+Step 90999/100000 | Episode reward: -4560.00 | Mean reward (10 eps): -4746.58 | Episode length: 1000
+Step 91999/100000 | Episode reward: -4560.22 | Mean reward (10 eps): -4892.71 | Episode length: 1000
+Step 92999/100000 | Episode reward: -5360.50 | Mean reward (10 eps): -4926.25 | Episode length: 1000
+Step 93999/100000 | Episode reward: -2763.03 | Mean reward (10 eps): -4696.51 | Episode length: 1000
+Step 94999/100000 | Episode reward: -4913.33 | Mean reward (10 eps): -4896.38 | Episode length: 1000
+Step 95999/100000 | Episode reward: -5400.87 | Mean reward (10 eps): -4981.61 | Episode length: 1000
+Step 96999/100000 | Episode reward: -4565.08 | Mean reward (10 eps): -4918.29 | Episode length: 1000
+Step 97999/100000 | Episode reward: -4556.42 | Mean reward (10 eps): -4940.44 | Episode length: 1000
+Step 98999/100000 | Episode reward: -3767.82 | Mean reward (10 eps): -4825.98 | Episode length: 1000
+Step 99999/100000 | Episode reward: -3050.73 | Mean reward (10 eps): -4349.80 | Episode length: 1000
